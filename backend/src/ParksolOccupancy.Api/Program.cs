@@ -42,7 +42,8 @@ if (app.Environment.IsDevelopment())
 {
     app.MapOpenApi();
 }
-else
+
+if (app.Configuration.GetValue("UseHttpsRedirection", false))
 {
     app.UseHttpsRedirection();
 }

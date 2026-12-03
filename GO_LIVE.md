@@ -45,19 +45,22 @@ dotnet user-secrets set "Occupancy:SeedDemoProjectsInMockMode" "false" --project
 3. افتح http://localhost:5173  
    البانر الأصفر لازم يختفي. الأرقام تبقى من Parksol.
 
-## 4) تشغيل إنتاج (سيرفر ANB / داخلي)
+## 4) تشغيل إنتاج (سيرفر ANB / Ubuntu)
 
-موصى به للتشغيل اليومي:
+التنصيب الموصى به: Docker — انظر **[INSTALL.md](./INSTALL.md)**.
 
-1. سيرفر Windows عليه .NET 8/10 + IIS **أو** خدمة Windows للـ API.
-2. SQL Server لقاعدة `ParksolOccupancyDb`.
-3. ابنِ الواجهة: `cd frontend && npm run build` وانشر مجلد `dist` على IIS (أو خلف الـ API كـ static files).
-4. الـ API يسمع HTTPS داخلي، والواجهة تتصل به (proxy `/api`).
-5. الشبكة: السيرفر يوصل لـ `172.16.6.100:8080`.
-6. أول تشغيل: اربط كل دور بـ SpaceGroup الأب (1st Floor, 2nd Floor, … مش zone A/B) من الـ API لو احتجتم، أو من شاشة الإعدادات المخفية `#/settings`.
-7. المزامنة الدورية تشتغل تلقائي.
+على جهاز Ubuntu داخلي:
 
-**الخلاصة:** التطوير محلي. الشاشات للبنك تتشاف من سيرفر داخلي بعد الرخصة، مش من جهاز مطوّر.
+```bash
+cp .env.example .env
+./install.sh
+```
+
+اللوحة: `http://IP-الجهاز:8080`
+
+الجهاز لازم يوصل لـ `172.16.6.100:8080`. بعد الرخصة غيّر `PARKSOL_MODE=Real` في `.env`.
+
+**الخلاصة:** التطوير على جهازك. شاشات البنك من سيرفر داخلي، مش من جهاز المطوّر.
 
 ## 5) إيقاف الـ Mock
 

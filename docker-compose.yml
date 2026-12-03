@@ -1,0 +1,53 @@
+services:
+  sql:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    environment:
+      ACCEPT_EULA: "Y"
+      MSSQL_SA_PASSWORD: ${MSSQL_SA_PASSWORD}
+      MSSQL_PID: Express
+    volumes:
+      - parksol-sql:/var/opt/mssql
+    healthcheck:
+      test: ["CMD-SHELL", "bash -c 'exec 3<>/dev/tcp/127.0.0.1/1433'"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 40s
+    restart: unless-stopped
+
+  api:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    environment:
+      ASPNETCORE_ENVIRONMENT: Production
+      UseHttpsRedirection: "false"
+      ConnectionStrings__DefaultConnection: Server=sql,1433;Database=ParksolOccupancyDb;User Id=sa;Password=${MSSQL_SA_PASSWORD};TrustServerCertificate=True;MultipleActiveResultSets=true
+      Parksol__Mode: ${PARKSOL_MODE:-Mock}
+      Parksol__BaseUrl: ${PARKSOL_BASE_URL:-}
+      Parksol__Username: ${PARKSOL_USERNAME:-}
+      Parksol__Password: ${PARKSOL_PASSWORD:-}
+      Occupancy__SeedDemoProjectsInMockMode: ${SEED_DEMO_PROJECTS:-true}
+      AdminAuth__ApiKey: ${ADMIN_API_KEY}
+      AdminAuth__HeaderName: X-Admin-Api-Key
+    depends_on:
+      sql:
+        condition: service_healthy
+    restart: unless-stopped
+
+  web:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      args:
+        VITE_PARKING_PROJECT_CODE: ${VITE_PARKING_PROJECT_CODE:-}
+    environment:
+      ADMIN_API_KEY: ${ADMIN_API_KEY}
+    ports:
+      - "${WEB_PORT:-8080}:80"
+    depends_on:
+      - api
+    restart: unless-stopped
+
+volumes:
+  parksol-sql:

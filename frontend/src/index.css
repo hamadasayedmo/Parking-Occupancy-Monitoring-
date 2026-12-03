@@ -1,0 +1,195 @@
+@import 'tailwindcss';
+/* Self-hosted fonts (no CDN). Inter renders Latin text and digits; Arabic glyphs fall through
+   to IBM Plex Sans Arabic, so mixed Arabic/English text uses the right face for each script. */
+@import '@fontsource-variable/inter/wght.css';
+@import '@fontsource/cairo/arabic-400.css';
+@import '@fontsource/cairo/arabic-500.css';
+@import '@fontsource/cairo/arabic-600.css';
+@import '@fontsource/cairo/arabic-700.css';
+@import '@fontsource/ibm-plex-sans-arabic/arabic-400.css';
+
+/* Calm, clinical palette. Status colours are meaning-bearing and must be used consistently:
+   each has a solid tone (bars, dots), a readable text tone, a soft background and a border. */
+:root {
+  --radius: 0.75rem;
+  --background: #f4f4fb;
+  --foreground: #212121;
+  --card: #ffffff;
+  --card-foreground: #212121;
+  --popover: #ffffff;
+  --popover-foreground: #212121;
+  --primary: #7b4ba8;
+  --primary-foreground: #ffffff;
+  --secondary: #f1f8fb;
+  --secondary-foreground: #212121;
+  --muted: #f1f8fb;
+  --muted-foreground: #616669;
+  --accent: #f1f8fb;
+  --accent-foreground: #212121;
+  --destructive: #be123c;
+  --border: #e6e6ee;
+  --input: #d5d5de;
+  --ring: #7b4ba8;
+  --brand-bar: #8b72b0;
+  --brand-header: #212121;
+
+  --occupied: #dc2626;
+  --occupied-fg: #b91c1c;
+  --occupied-soft: #fef2f2;
+  --occupied-border: #fecaca;
+
+  --available: #16a34a;
+  --available-fg: #15803d;
+  --available-soft: #f0fdf4;
+  --available-border: #bbf7d0;
+
+  --reserved: #f59e0b;
+  --reserved-fg: #b45309;
+  --reserved-soft: #fffbeb;
+  --reserved-border: #fde68a;
+
+  --failed: #be123c;
+  --failed-fg: #9f1239;
+  --failed-soft: #fff1f2;
+  --failed-border: #fda4af;
+
+  --potentially-failed: #ea580c;
+  --potentially-failed-fg: #c2410c;
+  --potentially-failed-soft: #fff7ed;
+  --potentially-failed-border: #fed7aa;
+
+  --closed: #6b7280;
+  --closed-fg: #4b5563;
+  --closed-soft: #f3f4f6;
+  --closed-border: #d1d5db;
+
+  --sleeping: #64748b;
+  --sleeping-fg: #475569;
+  --sleeping-soft: #f1f5f9;
+  --sleeping-border: #cbd5e1;
+
+  --buffer: #2563eb;
+  --buffer-fg: #1d4ed8;
+  --buffer-soft: #eff6ff;
+  --buffer-border: #bfdbfe;
+}
+
+@theme inline {
+  --font-sans: 'Inter Variable', 'Cairo', 'IBM Plex Sans Arabic', ui-sans-serif, system-ui, sans-serif;
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-brand-bar: var(--brand-bar);
+  --color-brand-header: var(--brand-header);
+
+  --color-occupied: var(--occupied);
+  --color-occupied-fg: var(--occupied-fg);
+  --color-occupied-soft: var(--occupied-soft);
+  --color-occupied-border: var(--occupied-border);
+  --color-available: var(--available);
+  --color-available-fg: var(--available-fg);
+  --color-available-soft: var(--available-soft);
+  --color-available-border: var(--available-border);
+  --color-reserved: var(--reserved);
+  --color-reserved-fg: var(--reserved-fg);
+  --color-reserved-soft: var(--reserved-soft);
+  --color-reserved-border: var(--reserved-border);
+  --color-failed: var(--failed);
+  --color-failed-fg: var(--failed-fg);
+  --color-failed-soft: var(--failed-soft);
+  --color-failed-border: var(--failed-border);
+  --color-potentially-failed: var(--potentially-failed);
+  --color-potentially-failed-fg: var(--potentially-failed-fg);
+  --color-potentially-failed-soft: var(--potentially-failed-soft);
+  --color-potentially-failed-border: var(--potentially-failed-border);
+  --color-closed: var(--closed);
+  --color-closed-fg: var(--closed-fg);
+  --color-closed-soft: var(--closed-soft);
+  --color-closed-border: var(--closed-border);
+  --color-sleeping: var(--sleeping);
+  --color-sleeping-fg: var(--sleeping-fg);
+  --color-sleeping-soft: var(--sleeping-soft);
+  --color-sleeping-border: var(--sleeping-border);
+  --color-buffer: var(--buffer);
+  --color-buffer-fg: var(--buffer-fg);
+  --color-buffer-soft: var(--buffer-soft);
+  --color-buffer-border: var(--buffer-border);
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+  html {
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+  body {
+    background: var(--background);
+    color: var(--foreground);
+    line-height: 1.5;
+  }
+  /* Arabic script needs more vertical room for diacritics. */
+  html:lang(ar) {
+    font-family: 'Cairo', 'IBM Plex Sans Arabic', ui-sans-serif, sans-serif;
+  }
+  html:lang(ar) body {
+    font-size: 1.0625rem;
+    line-height: 1.85;
+    letter-spacing: 0;
+  }
+  button:not(:disabled),
+  [role='button']:not(:disabled) {
+    cursor: pointer;
+  }
+}
+
+@layer utilities {
+  /* Equal-width digits so changing values don't shift layout. */
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+    font-feature-settings: 'tnum' 1;
+  }
+}
+
+@keyframes floor-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.floor-card {
+  animation: floor-in 0.45s ease-out both;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.floor-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 40px rgb(33 33 33 / 0.12);
+}

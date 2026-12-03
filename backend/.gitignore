@@ -1,0 +1,40 @@
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio / Rider / VS Code
+.vs/
+.idea/
+.vscode/
+*.user
+*.userosscache
+*.suo
+
+# Secrets & Local Environment Overrides (NEVER commit Parksol credentials)
+appsettings.*.local.json
+appsettings.Secret*.json
+.env
+.env.*
+!.env.example
+*.pfx
+*.key
+
+# Test Results
+[Tt]est[Rr]esult*/
+*.trx
+coverage*/
+
+# Frontend
+node_modules/
+dist/
+build/
+.vite/

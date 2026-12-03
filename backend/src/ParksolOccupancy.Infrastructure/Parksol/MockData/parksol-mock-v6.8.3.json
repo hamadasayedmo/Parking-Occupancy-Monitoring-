@@ -1,0 +1,1457 @@
+{
+  "testResponse": {
+    "status": "ok",
+    "message": "MOCK MODE: Parksol v6.8.3 simulated service is healthy (not connected to production)",
+    "results": []
+  },
+  "spaceGroups": [
+    {
+      "id": 101,
+      "description": "Tower A - Basement B1 Sensors",
+      "logicalAddress": "TA-B1-S",
+      "active": true,
+      "type": "SENSORS",
+      "totalSpaces": 50
+    },
+    {
+      "id": 102,
+      "description": "Tower A - Basement B2 Sensors",
+      "logicalAddress": "TA-B2-S",
+      "active": true,
+      "type": "SENSORS",
+      "totalSpaces": 40
+    },
+    {
+      "id": 109,
+      "description": "Entrance Totem Display - Tower A All",
+      "logicalAddress": "DISP-TA-ALL",
+      "active": true,
+      "type": "SENSORS",
+      "totalSpaces": 90
+    },
+    {
+      "id": 201,
+      "description": "Zone_East_Wing_A",
+      "logicalAddress": "Z-EW-01",
+      "active": true,
+      "type": "SENSORS",
+      "totalSpaces": 30
+    },
+    {
+      "id": 202,
+      "description": "South Deck Circulation Loop",
+      "logicalAddress": "SD-LOOP-1",
+      "active": true,
+      "type": "CIRCULATION",
+      "totalSpaces": 60
+    },
+    {
+      "id": 301,
+      "description": "Decommissioned Legacy Group",
+      "logicalAddress": "OLD-01",
+      "active": false,
+      "type": "SENSORS",
+      "totalSpaces": 15
+    },
+    {
+      "id": 1632,
+      "description": "1st Floor",
+      "logicalAddress": "1st Floor",
+      "active": true,
+      "type": "SENSORS",
+      "totalSpaces": 36
+    },
+    {
+      "id": 1633,
+      "description": "2nd Floor",
+      "logicalAddress": "2nd Floor",
+      "active": true,
+      "type": "SENSORS",
+      "totalSpaces": 43
+    },
+    {
+      "id": 1634,
+      "description": "3rd Floor",
+      "logicalAddress": "3rd Floor",
+      "active": true,
+      "type": "SENSORS",
+      "totalSpaces": 43
+    },
+    {
+      "id": 1635,
+      "description": "4th Floor",
+      "logicalAddress": "4th Floor",
+      "active": true,
+      "type": "SENSORS",
+      "totalSpaces": 43
+    },
+    {
+      "id": 1636,
+      "description": "5th Floor",
+      "logicalAddress": "5th Floor",
+      "active": true,
+      "type": "SENSORS",
+      "totalSpaces": 43
+    },
+    {
+      "id": 1639,
+      "description": "Basement 1",
+      "logicalAddress": "Basement 1",
+      "active": true,
+      "type": "SENSORS",
+      "totalSpaces": 72
+    },
+    {
+      "id": 1640,
+      "description": "Basement 2",
+      "logicalAddress": "Basement 2",
+      "active": true,
+      "type": "SENSORS",
+      "totalSpaces": 78
+    },
+    {
+      "id": 1641,
+      "description": "Basement 3",
+      "logicalAddress": "Basement 3",
+      "active": true,
+      "type": "SENSORS",
+      "totalSpaces": 78
+    },
+    {
+      "id": 1642,
+      "description": "Basement 4",
+      "logicalAddress": "Basement 4",
+      "active": true,
+      "type": "SENSORS",
+      "totalSpaces": 81
+    },
+    {
+      "id": 1637,
+      "description": "roof",
+      "logicalAddress": "roof",
+      "active": true,
+      "type": "SENSORS",
+      "totalSpaces": 23
+    }
+  ],
+  "spaceGroupStatuses": {
+    "101": {
+      "id": 101,
+      "active": true,
+      "totalSpaces": 50,
+      "totalBufferSpaces": 2,
+      "freeSpaces": 12,
+      "freeBufferSpaces": 1,
+      "configured": true,
+      "onlySystemRead": false,
+      "forDeletion": false
+    },
+    "102": {
+      "id": 102,
+      "active": true,
+      "totalSpaces": 40,
+      "totalBufferSpaces": 0,
+      "freeSpaces": 10,
+      "freeBufferSpaces": 0,
+      "configured": true,
+      "onlySystemRead": false,
+      "forDeletion": false
+    },
+    "109": {
+      "id": 109,
+      "active": true,
+      "totalSpaces": 90,
+      "totalBufferSpaces": 2,
+      "freeSpaces": 22,
+      "freeBufferSpaces": 1,
+      "configured": true,
+      "onlySystemRead": false,
+      "forDeletion": false
+    },
+    "201": {
+      "id": 201,
+      "active": true,
+      "totalSpaces": 30,
+      "totalBufferSpaces": 0,
+      "freeSpaces": 9,
+      "freeBufferSpaces": 0,
+      "configured": true,
+      "onlySystemRead": false,
+      "forDeletion": false
+    },
+    "202": {
+      "id": 202,
+      "active": true,
+      "totalSpaces": 60,
+      "totalBufferSpaces": 4,
+      "freeSpaces": 18,
+      "freeBufferSpaces": 2,
+      "loopTotalSpaces": 60,
+      "loopFreeSpaces": 18,
+      "parkingCount": 42,
+      "configured": true,
+      "onlySystemRead": false,
+      "forDeletion": false
+    },
+    "301": {
+      "id": 301,
+      "active": false,
+      "totalSpaces": 15,
+      "totalBufferSpaces": 0,
+      "freeSpaces": 0,
+      "freeBufferSpaces": 0,
+      "configured": false,
+      "onlySystemRead": false,
+      "forDeletion": true
+    },
+    "1632": {
+      "id": 1632,
+      "active": true,
+      "totalSpaces": 36,
+      "totalBufferSpaces": 0,
+      "freeSpaces": 14,
+      "freeBufferSpaces": 0,
+      "configured": true,
+      "onlySystemRead": false,
+      "forDeletion": false
+    },
+    "1633": {
+      "id": 1633,
+      "active": true,
+      "totalSpaces": 43,
+      "totalBufferSpaces": 0,
+      "freeSpaces": 16,
+      "freeBufferSpaces": 0,
+      "configured": true,
+      "onlySystemRead": false,
+      "forDeletion": false
+    },
+    "1634": {
+      "id": 1634,
+      "active": true,
+      "totalSpaces": 43,
+      "totalBufferSpaces": 0,
+      "freeSpaces": 17,
+      "freeBufferSpaces": 0,
+      "configured": true,
+      "onlySystemRead": false,
+      "forDeletion": false
+    },
+    "1635": {
+      "id": 1635,
+      "active": true,
+      "totalSpaces": 43,
+      "totalBufferSpaces": 0,
+      "freeSpaces": 15,
+      "freeBufferSpaces": 0,
+      "configured": true,
+      "onlySystemRead": false,
+      "forDeletion": false
+    },
+    "1636": {
+      "id": 1636,
+      "active": true,
+      "totalSpaces": 43,
+      "totalBufferSpaces": 0,
+      "freeSpaces": 18,
+      "freeBufferSpaces": 0,
+      "configured": true,
+      "onlySystemRead": false,
+      "forDeletion": false
+    },
+    "1637": {
+      "id": 1637,
+      "active": true,
+      "totalSpaces": 23,
+      "totalBufferSpaces": 0,
+      "freeSpaces": 9,
+      "freeBufferSpaces": 0,
+      "configured": true,
+      "onlySystemRead": false,
+      "forDeletion": false
+    },
+    "1639": {
+      "id": 1639,
+      "active": true,
+      "totalSpaces": 72,
+      "totalBufferSpaces": 0,
+      "freeSpaces": 28,
+      "freeBufferSpaces": 0,
+      "configured": true,
+      "onlySystemRead": false,
+      "forDeletion": false
+    },
+    "1640": {
+      "id": 1640,
+      "active": true,
+      "totalSpaces": 78,
+      "totalBufferSpaces": 0,
+      "freeSpaces": 30,
+      "freeBufferSpaces": 0,
+      "configured": true,
+      "onlySystemRead": false,
+      "forDeletion": false
+    },
+    "1641": {
+      "id": 1641,
+      "active": true,
+      "totalSpaces": 78,
+      "totalBufferSpaces": 0,
+      "freeSpaces": 32,
+      "freeBufferSpaces": 0,
+      "configured": true,
+      "onlySystemRead": false,
+      "forDeletion": false
+    },
+    "1642": {
+      "id": 1642,
+      "active": true,
+      "totalSpaces": 81,
+      "totalBufferSpaces": 0,
+      "freeSpaces": 29,
+      "freeBufferSpaces": 0,
+      "configured": true,
+      "onlySystemRead": false,
+      "forDeletion": false
+    }
+  },
+  "sensorDetectorsStatuses": {
+    "101": {
+      "id": 101,
+      "totalCount": 50,
+      "freeCount": 12,
+      "totalSensorCount": 50,
+      "occupiedCount": 34,
+      "reservedCount": 2,
+      "parkingTimeExceededCount": 3,
+      "temperatureExceededCount": 0,
+      "failedCount": 1,
+      "potentiallyFailedCount": 0,
+      "closedCount": 1,
+      "sleepingCount": 0,
+      "enabledCount": 50,
+      "activeCount": 49
+    },
+    "102": {
+      "id": 102,
+      "totalCount": 40,
+      "freeCount": 10,
+      "totalSensorCount": 40,
+      "occupiedCount": 28,
+      "reservedCount": 0,
+      "parkingTimeExceededCount": 1,
+      "temperatureExceededCount": 0,
+      "failedCount": 0,
+      "potentiallyFailedCount": 1,
+      "closedCount": 0,
+      "sleepingCount": 2,
+      "enabledCount": 40,
+      "activeCount": 40
+    },
+    "109": {
+      "id": 109,
+      "totalCount": 90,
+      "freeCount": 22,
+      "totalSensorCount": 90,
+      "occupiedCount": 62,
+      "reservedCount": 2,
+      "parkingTimeExceededCount": 4,
+      "temperatureExceededCount": 0,
+      "failedCount": 1,
+      "potentiallyFailedCount": 1,
+      "closedCount": 1,
+      "sleepingCount": 2,
+      "enabledCount": 90,
+      "activeCount": 89
+    },
+    "201": {
+      "id": 201,
+      "totalCount": 30,
+      "freeCount": 9,
+      "totalSensorCount": 15,
+      "occupiedCount": 20,
+      "reservedCount": 1,
+      "parkingTimeExceededCount": 0,
+      "temperatureExceededCount": 0,
+      "failedCount": 0,
+      "potentiallyFailedCount": 0,
+      "closedCount": 0,
+      "sleepingCount": 0,
+      "enabledCount": 30,
+      "activeCount": 30
+    },
+    "202": {
+      "id": 202,
+      "totalCount": 0,
+      "freeCount": 0,
+      "totalSensorCount": 0,
+      "occupiedCount": 0,
+      "reservedCount": 0,
+      "parkingTimeExceededCount": 0,
+      "temperatureExceededCount": 0,
+      "failedCount": 0,
+      "potentiallyFailedCount": 0,
+      "closedCount": 0,
+      "sleepingCount": 0,
+      "enabledCount": 0,
+      "activeCount": 0
+    },
+    "301": {
+      "id": 301,
+      "totalCount": 15,
+      "freeCount": 0,
+      "totalSensorCount": 15,
+      "occupiedCount": 0,
+      "reservedCount": 0,
+      "parkingTimeExceededCount": 0,
+      "temperatureExceededCount": 0,
+      "failedCount": 15,
+      "potentiallyFailedCount": 0,
+      "closedCount": 0,
+      "sleepingCount": 0,
+      "enabledCount": 0,
+      "activeCount": 0
+    },
+    "1632": {
+      "id": 1632,
+      "totalCount": 36,
+      "freeCount": 14,
+      "totalSensorCount": 36,
+      "occupiedCount": 22,
+      "reservedCount": 0,
+      "parkingTimeExceededCount": 0,
+      "temperatureExceededCount": 0,
+      "failedCount": 0,
+      "potentiallyFailedCount": 0,
+      "closedCount": 0,
+      "sleepingCount": 0,
+      "enabledCount": 36,
+      "activeCount": 36
+    },
+    "1633": {
+      "id": 1633,
+      "totalCount": 43,
+      "freeCount": 16,
+      "totalSensorCount": 43,
+      "occupiedCount": 27,
+      "reservedCount": 0,
+      "parkingTimeExceededCount": 0,
+      "temperatureExceededCount": 0,
+      "failedCount": 0,
+      "potentiallyFailedCount": 0,
+      "closedCount": 0,
+      "sleepingCount": 0,
+      "enabledCount": 43,
+      "activeCount": 43
+    },
+    "1634": {
+      "id": 1634,
+      "totalCount": 43,
+      "freeCount": 17,
+      "totalSensorCount": 43,
+      "occupiedCount": 26,
+      "reservedCount": 0,
+      "parkingTimeExceededCount": 0,
+      "temperatureExceededCount": 0,
+      "failedCount": 0,
+      "potentiallyFailedCount": 0,
+      "closedCount": 0,
+      "sleepingCount": 0,
+      "enabledCount": 43,
+      "activeCount": 43
+    },
+    "1635": {
+      "id": 1635,
+      "totalCount": 43,
+      "freeCount": 15,
+      "totalSensorCount": 43,
+      "occupiedCount": 28,
+      "reservedCount": 0,
+      "parkingTimeExceededCount": 0,
+      "temperatureExceededCount": 0,
+      "failedCount": 0,
+      "potentiallyFailedCount": 0,
+      "closedCount": 0,
+      "sleepingCount": 0,
+      "enabledCount": 43,
+      "activeCount": 43
+    },
+    "1636": {
+      "id": 1636,
+      "totalCount": 43,
+      "freeCount": 18,
+      "totalSensorCount": 43,
+      "occupiedCount": 25,
+      "reservedCount": 0,
+      "parkingTimeExceededCount": 0,
+      "temperatureExceededCount": 0,
+      "failedCount": 0,
+      "potentiallyFailedCount": 0,
+      "closedCount": 0,
+      "sleepingCount": 0,
+      "enabledCount": 43,
+      "activeCount": 43
+    },
+    "1637": {
+      "id": 1637,
+      "totalCount": 23,
+      "freeCount": 9,
+      "totalSensorCount": 23,
+      "occupiedCount": 14,
+      "reservedCount": 0,
+      "parkingTimeExceededCount": 0,
+      "temperatureExceededCount": 0,
+      "failedCount": 0,
+      "potentiallyFailedCount": 0,
+      "closedCount": 0,
+      "sleepingCount": 0,
+      "enabledCount": 23,
+      "activeCount": 23
+    },
+    "1639": {
+      "id": 1639,
+      "totalCount": 72,
+      "freeCount": 28,
+      "totalSensorCount": 72,
+      "occupiedCount": 44,
+      "reservedCount": 0,
+      "parkingTimeExceededCount": 0,
+      "temperatureExceededCount": 0,
+      "failedCount": 0,
+      "potentiallyFailedCount": 0,
+      "closedCount": 0,
+      "sleepingCount": 0,
+      "enabledCount": 72,
+      "activeCount": 72
+    },
+    "1640": {
+      "id": 1640,
+      "totalCount": 78,
+      "freeCount": 30,
+      "totalSensorCount": 78,
+      "occupiedCount": 48,
+      "reservedCount": 0,
+      "parkingTimeExceededCount": 0,
+      "temperatureExceededCount": 0,
+      "failedCount": 0,
+      "potentiallyFailedCount": 0,
+      "closedCount": 0,
+      "sleepingCount": 0,
+      "enabledCount": 78,
+      "activeCount": 78
+    },
+    "1641": {
+      "id": 1641,
+      "totalCount": 78,
+      "freeCount": 32,
+      "totalSensorCount": 78,
+      "occupiedCount": 46,
+      "reservedCount": 0,
+      "parkingTimeExceededCount": 0,
+      "temperatureExceededCount": 0,
+      "failedCount": 0,
+      "potentiallyFailedCount": 0,
+      "closedCount": 0,
+      "sleepingCount": 0,
+      "enabledCount": 78,
+      "activeCount": 78
+    },
+    "1642": {
+      "id": 1642,
+      "totalCount": 81,
+      "freeCount": 29,
+      "totalSensorCount": 81,
+      "occupiedCount": 52,
+      "reservedCount": 0,
+      "parkingTimeExceededCount": 0,
+      "temperatureExceededCount": 0,
+      "failedCount": 0,
+      "potentiallyFailedCount": 0,
+      "closedCount": 0,
+      "sleepingCount": 0,
+      "enabledCount": 81,
+      "activeCount": 81
+    }
+  },
+  "sensorDetectors": {
+    "101": [
+      {
+        "id": 1001,
+        "description": "Bay B1-01",
+        "logicalAddress": "B1-01",
+        "active": true,
+        "concetratorId": 10,
+        "address": "1",
+        "cameraId": "",
+        "mode": "ULTRASONIC",
+        "sensorActive": true,
+        "type": "REGULAR",
+        "sensorOccupied": true,
+        "detectorReserved": false
+      },
+      {
+        "id": 1002,
+        "description": "Bay B1-02 Accessible",
+        "logicalAddress": "B1-02",
+        "active": true,
+        "concetratorId": 10,
+        "address": "2",
+        "cameraId": "",
+        "mode": "ULTRASONIC",
+        "sensorActive": true,
+        "type": "HANDYCAP",
+        "sensorOccupied": false,
+        "detectorReserved": false
+      },
+      {
+        "id": 1003,
+        "description": "Bay B1-03 EV",
+        "logicalAddress": "B1-03",
+        "active": true,
+        "concetratorId": 10,
+        "address": "3",
+        "cameraId": "",
+        "mode": "ULTRASONIC",
+        "sensorActive": true,
+        "type": "ELECTRIC_CAR_PARKING",
+        "sensorOccupied": false,
+        "detectorReserved": true
+      }
+    ],
+    "102": [
+      {
+        "id": 2001,
+        "description": "Bay B2-01",
+        "logicalAddress": "B2-01",
+        "active": true,
+        "concetratorId": 11,
+        "address": "1",
+        "cameraId": "",
+        "mode": "ULTRASONIC",
+        "sensorActive": true,
+        "type": "REGULAR",
+        "sensorOccupied": true,
+        "detectorReserved": false
+      },
+      {
+        "id": 2002,
+        "description": "Bay B2-02",
+        "logicalAddress": "B2-02",
+        "active": true,
+        "concetratorId": 11,
+        "address": "2",
+        "cameraId": "",
+        "mode": "ULTRASONIC",
+        "sensorActive": true,
+        "type": "REGULAR",
+        "sensorOccupied": false,
+        "detectorReserved": false
+      }
+    ],
+    "109": [
+      {
+        "id": 1001,
+        "description": "Bay B1-01",
+        "logicalAddress": "B1-01",
+        "active": true,
+        "concetratorId": 10,
+        "address": "1",
+        "cameraId": "",
+        "mode": "ULTRASONIC",
+        "sensorActive": true,
+        "type": "REGULAR",
+        "sensorOccupied": true,
+        "detectorReserved": false
+      },
+      {
+        "id": 2001,
+        "description": "Bay B2-01",
+        "logicalAddress": "B2-01",
+        "active": true,
+        "concetratorId": 11,
+        "address": "1",
+        "cameraId": "",
+        "mode": "ULTRASONIC",
+        "sensorActive": true,
+        "type": "REGULAR",
+        "sensorOccupied": true,
+        "detectorReserved": false
+      }
+    ],
+    "201": [
+      {
+        "id": 3001,
+        "description": "TOF Bay EW-1A",
+        "logicalAddress": "EW-1A",
+        "active": true,
+        "concetratorId": 21,
+        "address": "1A",
+        "cameraId": "",
+        "mode": "TOF_DOUBLE_SIDED_DETECTOR",
+        "sensorActive": true,
+        "type": "REGULAR",
+        "sensorOccupied": true,
+        "detectorReserved": false
+      },
+      {
+        "id": 3002,
+        "description": "TOF Bay EW-1B",
+        "logicalAddress": "EW-1B",
+        "active": true,
+        "concetratorId": 21,
+        "address": "1B",
+        "cameraId": "",
+        "mode": "TOF_DOUBLE_SIDED_DETECTOR",
+        "sensorActive": true,
+        "type": "FAMILY_PARKING",
+        "sensorOccupied": false,
+        "detectorReserved": false
+      }
+    ],
+    "202": [],
+    "301": [],
+    "1632": [
+      {
+        "id": 16320,
+        "description": "1st Floor sensor",
+        "logicalAddress": "ZC1-1",
+        "active": true,
+        "concetratorId": 784,
+        "address": "1",
+        "cameraId": "",
+        "mode": "ULTRASONIC",
+        "sensorActive": true,
+        "type": "REGULAR",
+        "sensorOccupied": true,
+        "detectorReserved": false
+      }
+    ],
+    "1633": [
+      {
+        "id": 16330,
+        "description": "2nd Floor sensor",
+        "logicalAddress": "ZC3-1",
+        "active": true,
+        "concetratorId": 737,
+        "address": "1",
+        "cameraId": "",
+        "mode": "ULTRASONIC",
+        "sensorActive": true,
+        "type": "REGULAR",
+        "sensorOccupied": true,
+        "detectorReserved": false
+      }
+    ],
+    "1634": [
+      {
+        "id": 16340,
+        "description": "3rd Floor sensor",
+        "logicalAddress": "ZC4-1",
+        "active": true,
+        "concetratorId": 914,
+        "address": "1",
+        "cameraId": "",
+        "mode": "ULTRASONIC",
+        "sensorActive": true,
+        "type": "REGULAR",
+        "sensorOccupied": true,
+        "detectorReserved": false
+      }
+    ],
+    "1635": [
+      {
+        "id": 16350,
+        "description": "4th Floor sensor",
+        "logicalAddress": "ZC5-1",
+        "active": true,
+        "concetratorId": 851,
+        "address": "1",
+        "cameraId": "",
+        "mode": "ULTRASONIC",
+        "sensorActive": true,
+        "type": "REGULAR",
+        "sensorOccupied": true,
+        "detectorReserved": false
+      }
+    ],
+    "1636": [
+      {
+        "id": 16360,
+        "description": "5th Floor sensor",
+        "logicalAddress": "ZC6-1",
+        "active": true,
+        "concetratorId": 1267,
+        "address": "1",
+        "cameraId": "",
+        "mode": "ULTRASONIC",
+        "sensorActive": true,
+        "type": "REGULAR",
+        "sensorOccupied": true,
+        "detectorReserved": false
+      }
+    ],
+    "1637": [
+      {
+        "id": 16370,
+        "description": "roof sensor",
+        "logicalAddress": "ZC12-1",
+        "active": true,
+        "concetratorId": 1270,
+        "address": "1",
+        "cameraId": "",
+        "mode": "ULTRASONIC",
+        "sensorActive": true,
+        "type": "REGULAR",
+        "sensorOccupied": true,
+        "detectorReserved": false
+      }
+    ],
+    "1639": [
+      {
+        "id": 16390,
+        "description": "Basement 1 sensor",
+        "logicalAddress": "ZC8-1",
+        "active": true,
+        "concetratorId": 1014,
+        "address": "1",
+        "cameraId": "",
+        "mode": "ULTRASONIC",
+        "sensorActive": true,
+        "type": "REGULAR",
+        "sensorOccupied": true,
+        "detectorReserved": false
+      }
+    ],
+    "1640": [
+      {
+        "id": 16400,
+        "description": "Basement 2 sensor",
+        "logicalAddress": "ZC9-1",
+        "active": true,
+        "concetratorId": 1061,
+        "address": "1",
+        "cameraId": "",
+        "mode": "ULTRASONIC",
+        "sensorActive": true,
+        "type": "REGULAR",
+        "sensorOccupied": true,
+        "detectorReserved": false
+      }
+    ],
+    "1641": [
+      {
+        "id": 16410,
+        "description": "Basement 3 sensor",
+        "logicalAddress": "ZC10-1",
+        "active": true,
+        "concetratorId": 1124,
+        "address": "1",
+        "cameraId": "",
+        "mode": "ULTRASONIC",
+        "sensorActive": true,
+        "type": "REGULAR",
+        "sensorOccupied": true,
+        "detectorReserved": false
+      }
+    ],
+    "1642": [
+      {
+        "id": 16420,
+        "description": "Basement 4 sensor",
+        "logicalAddress": "ZC11-1",
+        "active": true,
+        "concetratorId": 1221,
+        "address": "1",
+        "cameraId": "",
+        "mode": "ULTRASONIC",
+        "sensorActive": true,
+        "type": "REGULAR",
+        "sensorOccupied": true,
+        "detectorReserved": false
+      }
+    ]
+  },
+  "concentrators": [
+    {
+      "id": 10,
+      "description": "MOCK ZC B1-A",
+      "logicalAddress": "ZC10",
+      "active": true,
+      "ipAddress": "192.0.2.10",
+      "port": 8081,
+      "type": "ULTRASONIC_SENSORS"
+    },
+    {
+      "id": 11,
+      "description": "MOCK ZC B2-A",
+      "logicalAddress": "ZC11",
+      "active": true,
+      "ipAddress": "192.0.2.11",
+      "port": 8081,
+      "type": "ULTRASONIC_SENSORS"
+    },
+    {
+      "id": 12,
+      "description": "MOCK ZC B2-B (not yet mapped, reports inactive)",
+      "logicalAddress": "ZC12",
+      "active": true,
+      "ipAddress": "192.0.2.12",
+      "port": 8081,
+      "type": "ULTRASONIC_SENSORS"
+    },
+    {
+      "id": 21,
+      "description": "MOCK ZC East Wing (TOF)",
+      "logicalAddress": "ZC21",
+      "active": true,
+      "ipAddress": "192.0.2.21",
+      "port": 8081,
+      "type": "TOF_SENSORS"
+    },
+    {
+      "id": 784,
+      "description": "ZC1",
+      "logicalAddress": "ZC1",
+      "active": true,
+      "ipAddress": "172.16.6.184",
+      "port": 8081,
+      "type": "ULTRASONIC_SENSORS"
+    },
+    {
+      "id": 737,
+      "description": "ZC3",
+      "logicalAddress": "ZC3",
+      "active": true,
+      "ipAddress": "172.16.6.137",
+      "port": 8081,
+      "type": "ULTRASONIC_SENSORS"
+    },
+    {
+      "id": 914,
+      "description": "ZC4",
+      "logicalAddress": "ZC4",
+      "active": true,
+      "ipAddress": "172.16.6.114",
+      "port": 8081,
+      "type": "ULTRASONIC_SENSORS"
+    },
+    {
+      "id": 851,
+      "description": "ZC5",
+      "logicalAddress": "ZC5",
+      "active": true,
+      "ipAddress": "172.16.6.51",
+      "port": 8081,
+      "type": "ULTRASONIC_SENSORS"
+    },
+    {
+      "id": 1267,
+      "description": "ZC6",
+      "logicalAddress": "ZC6",
+      "active": true,
+      "ipAddress": "172.16.6.67",
+      "port": 8081,
+      "type": "ULTRASONIC_SENSORS"
+    },
+    {
+      "id": 1014,
+      "description": "ZC8",
+      "logicalAddress": "ZC8",
+      "active": true,
+      "ipAddress": "172.16.6.14",
+      "port": 8081,
+      "type": "ULTRASONIC_SENSORS"
+    },
+    {
+      "id": 1061,
+      "description": "ZC9",
+      "logicalAddress": "ZC9",
+      "active": true,
+      "ipAddress": "172.16.6.61",
+      "port": 8081,
+      "type": "ULTRASONIC_SENSORS"
+    },
+    {
+      "id": 1124,
+      "description": "ZC10",
+      "logicalAddress": "ZC10",
+      "active": true,
+      "ipAddress": "172.16.6.124",
+      "port": 8081,
+      "type": "ULTRASONIC_SENSORS"
+    },
+    {
+      "id": 1221,
+      "description": "ZC11",
+      "logicalAddress": "ZC11",
+      "active": true,
+      "ipAddress": "172.16.6.21",
+      "port": 8081,
+      "type": "ULTRASONIC_SENSORS"
+    },
+    {
+      "id": 1270,
+      "description": "ZC12",
+      "logicalAddress": "ZC12",
+      "active": true,
+      "ipAddress": "172.16.6.70",
+      "port": 8081,
+      "type": "ULTRASONIC_SENSORS"
+    }
+  ],
+  "concentratorStatuses": {
+    "10": {
+      "id": 10,
+      "active": true,
+      "changeTimestamp": "2026-11-29T08:00:00Z",
+      "readErrorCount": 0,
+      "serviceMode": false
+    },
+    "11": {
+      "id": 11,
+      "active": true,
+      "changeTimestamp": "2026-11-29T08:00:05Z",
+      "readErrorCount": 2,
+      "serviceMode": false
+    },
+    "12": {
+      "id": 12,
+      "active": false,
+      "changeTimestamp": null,
+      "readErrorCount": null,
+      "serviceMode": false
+    },
+    "21": {
+      "id": 21,
+      "active": true,
+      "changeTimestamp": "2026-11-29T08:00:10Z",
+      "readErrorCount": 0,
+      "serviceMode": false
+    },
+    "737": {
+      "id": 737,
+      "active": true,
+      "changeTimestamp": "2026-12-03T08:00:00Z",
+      "readErrorCount": 0,
+      "serviceMode": false
+    },
+    "784": {
+      "id": 784,
+      "active": true,
+      "changeTimestamp": "2026-12-03T08:00:00Z",
+      "readErrorCount": 0,
+      "serviceMode": false
+    },
+    "851": {
+      "id": 851,
+      "active": true,
+      "changeTimestamp": "2026-12-03T08:00:00Z",
+      "readErrorCount": 0,
+      "serviceMode": false
+    },
+    "914": {
+      "id": 914,
+      "active": true,
+      "changeTimestamp": "2026-12-03T08:00:00Z",
+      "readErrorCount": 0,
+      "serviceMode": false
+    },
+    "1014": {
+      "id": 1014,
+      "active": true,
+      "changeTimestamp": "2026-12-03T08:00:00Z",
+      "readErrorCount": 0,
+      "serviceMode": false
+    },
+    "1061": {
+      "id": 1061,
+      "active": true,
+      "changeTimestamp": "2026-12-03T08:00:00Z",
+      "readErrorCount": 0,
+      "serviceMode": false
+    },
+    "1124": {
+      "id": 1124,
+      "active": true,
+      "changeTimestamp": "2026-12-03T08:00:00Z",
+      "readErrorCount": 0,
+      "serviceMode": false
+    },
+    "1221": {
+      "id": 1221,
+      "active": true,
+      "changeTimestamp": "2026-12-03T08:00:00Z",
+      "readErrorCount": 0,
+      "serviceMode": false
+    },
+    "1267": {
+      "id": 1267,
+      "active": true,
+      "changeTimestamp": "2026-12-03T08:00:00Z",
+      "readErrorCount": 0,
+      "serviceMode": false
+    },
+    "1270": {
+      "id": 1270,
+      "active": true,
+      "changeTimestamp": "2026-12-03T08:00:00Z",
+      "readErrorCount": 0,
+      "serviceMode": false
+    }
+  },
+  "concentratorSensorDetectors": {
+    "10": [
+      {
+        "id": 1001,
+        "description": "Bay B1-01",
+        "logicalAddress": "B1-01",
+        "active": true,
+        "concetratorId": 10,
+        "address": "1",
+        "cameraId": "",
+        "mode": "ULTRASONIC",
+        "sensorActive": true,
+        "type": "REGULAR",
+        "sensorOccupied": true,
+        "detectorReserved": false
+      },
+      {
+        "id": 1002,
+        "description": "Bay B1-02 Accessible",
+        "logicalAddress": "B1-02",
+        "active": true,
+        "concetratorId": 10,
+        "address": "2",
+        "cameraId": "",
+        "mode": "ULTRASONIC",
+        "sensorActive": true,
+        "type": "HANDYCAP",
+        "sensorOccupied": false,
+        "detectorReserved": false
+      },
+      {
+        "id": 1003,
+        "description": "Bay B1-03 EV",
+        "logicalAddress": "B1-03",
+        "active": true,
+        "concetratorId": 10,
+        "address": "3",
+        "cameraId": "",
+        "mode": "ULTRASONIC",
+        "sensorActive": true,
+        "type": "ELECTRIC_CAR_PARKING",
+        "sensorOccupied": false,
+        "detectorReserved": true
+      }
+    ],
+    "11": [
+      {
+        "id": 2001,
+        "description": "Bay B2-01",
+        "logicalAddress": "B2-01",
+        "active": true,
+        "concetratorId": 11,
+        "address": "1",
+        "cameraId": "",
+        "mode": "ULTRASONIC",
+        "sensorActive": true,
+        "type": "REGULAR",
+        "sensorOccupied": true,
+        "detectorReserved": false
+      },
+      {
+        "id": 2002,
+        "description": "Bay B2-02",
+        "logicalAddress": "B2-02",
+        "active": true,
+        "concetratorId": 11,
+        "address": "2",
+        "cameraId": "",
+        "mode": "ULTRASONIC",
+        "sensorActive": true,
+        "type": "REGULAR",
+        "sensorOccupied": false,
+        "detectorReserved": false
+      }
+    ],
+    "12": [
+      {
+        "id": 1001,
+        "description": "Bay B2-31 (same SensorDetector.id as ZC10 bay B1-01)",
+        "logicalAddress": "B2-31",
+        "active": true,
+        "concetratorId": 12,
+        "address": "1",
+        "cameraId": "",
+        "mode": "ULTRASONIC",
+        "sensorActive": false,
+        "type": "REGULAR",
+        "sensorOccupied": false,
+        "detectorReserved": false
+      },
+      {
+        "id": 1002,
+        "description": "Bay B2-32",
+        "logicalAddress": "B2-32",
+        "active": true,
+        "concetratorId": 12,
+        "address": "2",
+        "cameraId": "",
+        "mode": "ULTRASONIC",
+        "sensorActive": false,
+        "type": "REGULAR",
+        "sensorOccupied": false,
+        "detectorReserved": false
+      }
+    ],
+    "21": [
+      {
+        "id": 3001,
+        "description": "TOF Bay EW-1A",
+        "logicalAddress": "EW-1A",
+        "active": true,
+        "concetratorId": 21,
+        "address": "1A",
+        "cameraId": "",
+        "mode": "TOF_DOUBLE_SIDED_DETECTOR",
+        "sensorActive": true,
+        "type": "REGULAR",
+        "sensorOccupied": true,
+        "detectorReserved": false
+      },
+      {
+        "id": 3002,
+        "description": "TOF Bay EW-1B",
+        "logicalAddress": "EW-1B",
+        "active": true,
+        "concetratorId": 21,
+        "address": "1B",
+        "cameraId": "",
+        "mode": "TOF_DOUBLE_SIDED_DETECTOR",
+        "sensorActive": true,
+        "type": "FAMILY_PARKING",
+        "sensorOccupied": false,
+        "detectorReserved": false
+      }
+    ],
+    "737": [
+      {
+        "id": 16330,
+        "description": "2nd Floor sensor",
+        "logicalAddress": "ZC3-1",
+        "active": true,
+        "concetratorId": 737,
+        "address": "1",
+        "cameraId": "",
+        "mode": "ULTRASONIC",
+        "sensorActive": true,
+        "type": "REGULAR",
+        "sensorOccupied": true,
+        "detectorReserved": false
+      }
+    ],
+    "784": [
+      {
+        "id": 16320,
+        "description": "1st Floor sensor",
+        "logicalAddress": "ZC1-1",
+        "active": true,
+        "concetratorId": 784,
+        "address": "1",
+        "cameraId": "",
+        "mode": "ULTRASONIC",
+        "sensorActive": true,
+        "type": "REGULAR",
+        "sensorOccupied": true,
+        "detectorReserved": false
+      }
+    ],
+    "851": [
+      {
+        "id": 16350,
+        "description": "4th Floor sensor",
+        "logicalAddress": "ZC5-1",
+        "active": true,
+        "concetratorId": 851,
+        "address": "1",
+        "cameraId": "",
+        "mode": "ULTRASONIC",
+        "sensorActive": true,
+        "type": "REGULAR",
+        "sensorOccupied": true,
+        "detectorReserved": false
+      }
+    ],
+    "914": [
+      {
+        "id": 16340,
+        "description": "3rd Floor sensor",
+        "logicalAddress": "ZC4-1",
+        "active": true,
+        "concetratorId": 914,
+        "address": "1",
+        "cameraId": "",
+        "mode": "ULTRASONIC",
+        "sensorActive": true,
+        "type": "REGULAR",
+        "sensorOccupied": true,
+        "detectorReserved": false
+      }
+    ],
+    "1014": [
+      {
+        "id": 16390,
+        "description": "Basement 1 sensor",
+        "logicalAddress": "ZC8-1",
+        "active": true,
+        "concetratorId": 1014,
+        "address": "1",
+        "cameraId": "",
+        "mode": "ULTRASONIC",
+        "sensorActive": true,
+        "type": "REGULAR",
+        "sensorOccupied": true,
+        "detectorReserved": false
+      }
+    ],
+    "1061": [
+      {
+        "id": 16400,
+        "description": "Basement 2 sensor",
+        "logicalAddress": "ZC9-1",
+        "active": true,
+        "concetratorId": 1061,
+        "address": "1",
+        "cameraId": "",
+        "mode": "ULTRASONIC",
+        "sensorActive": true,
+        "type": "REGULAR",
+        "sensorOccupied": true,
+        "detectorReserved": false
+      }
+    ],
+    "1124": [
+      {
+        "id": 16410,
+        "description": "Basement 3 sensor",
+        "logicalAddress": "ZC10-1",
+        "active": true,
+        "concetratorId": 1124,
+        "address": "1",
+        "cameraId": "",
+        "mode": "ULTRASONIC",
+        "sensorActive": true,
+        "type": "REGULAR",
+        "sensorOccupied": true,
+        "detectorReserved": false
+      }
+    ],
+    "1221": [
+      {
+        "id": 16420,
+        "description": "Basement 4 sensor",
+        "logicalAddress": "ZC11-1",
+        "active": true,
+        "concetratorId": 1221,
+        "address": "1",
+        "cameraId": "",
+        "mode": "ULTRASONIC",
+        "sensorActive": true,
+        "type": "REGULAR",
+        "sensorOccupied": true,
+        "detectorReserved": false
+      }
+    ],
+    "1267": [
+      {
+        "id": 16360,
+        "description": "5th Floor sensor",
+        "logicalAddress": "ZC6-1",
+        "active": true,
+        "concetratorId": 1267,
+        "address": "1",
+        "cameraId": "",
+        "mode": "ULTRASONIC",
+        "sensorActive": true,
+        "type": "REGULAR",
+        "sensorOccupied": true,
+        "detectorReserved": false
+      }
+    ],
+    "1270": [
+      {
+        "id": 16370,
+        "description": "roof sensor",
+        "logicalAddress": "ZC12-1",
+        "active": true,
+        "concetratorId": 1270,
+        "address": "1",
+        "cameraId": "",
+        "mode": "ULTRASONIC",
+        "sensorActive": true,
+        "type": "REGULAR",
+        "sensorOccupied": true,
+        "detectorReserved": false
+      }
+    ]
+  },
+  "sensorDetectorStatuses": {
+    "10:1001": {
+      "id": 1001,
+      "sensorActive": true,
+      "detectorActive": true,
+      "sensorChangeTimestamp": "2026-11-29T07:58:00Z",
+      "detectorChangeTimestamp": "2026-11-29T07:58:00Z",
+      "sensorReadErrorCount": 0,
+      "detectorReadErrorCount": 0,
+      "sensorEnabled": true,
+      "detectorEnabled": true,
+      "sensorOccupied": true,
+      "detectorOccupied": true,
+      "detectorReserved": false,
+      "potentiallyFailed": false,
+      "sensorFailed": false,
+      "detectorFailed": false,
+      "closed": false,
+      "sleeping": false
+    },
+    "10:1003": {
+      "id": 1003,
+      "sensorActive": true,
+      "detectorActive": true,
+      "sensorChangeTimestamp": "2026-11-29T06:10:00Z",
+      "detectorChangeTimestamp": "2026-11-29T06:10:00Z",
+      "sensorReadErrorCount": 0,
+      "detectorReadErrorCount": 0,
+      "sensorEnabled": true,
+      "detectorEnabled": true,
+      "sensorOccupied": false,
+      "detectorOccupied": false,
+      "detectorReserved": true,
+      "potentiallyFailed": false,
+      "sensorFailed": false,
+      "detectorFailed": false,
+      "closed": false,
+      "sleeping": false
+    },
+    "12:1001": {
+      "id": 1001,
+      "sensorActive": false,
+      "detectorActive": false,
+      "sensorChangeTimestamp": null,
+      "detectorChangeTimestamp": null,
+      "sensorReadErrorCount": null,
+      "detectorReadErrorCount": null,
+      "sensorEnabled": true,
+      "detectorEnabled": true,
+      "sensorOccupied": false,
+      "detectorOccupied": false,
+      "detectorReserved": false,
+      "potentiallyFailed": false,
+      "sensorFailed": false,
+      "detectorFailed": false,
+      "closed": false,
+      "sleeping": false
+    }
+  }
+}
